@@ -1,0 +1,9 @@
+<!-- The launcher and widget wash: purple at the top-left fading into deep green. -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:type="radial" android:centerX="35" android:centerY="12" android:gradientRadius="95">
+    <item android:offset="0" android:color="#A78BFA" />
+    <item android:offset="0.25" android:color="#7C3AED" />
+    <item android:offset="0.5" android:color="#4C1D95" />
+    <item android:offset="0.78" android:color="#0F5F4B" />
+    <item android:offset="1" android:color="#10B981" />
+</gradient>
