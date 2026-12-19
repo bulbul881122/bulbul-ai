@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Bulbul</string>
+    <string name="controls_name">Bulbul Controls</string>
+    <string name="bulbul_greeting">வணக்கம் VK! இன்று நான் உங்களுக்கு எப்படி உதவ முடியும்?</string>
+    <string name="paused_badge">Bulbul Paused for Security</string>
+    <string name="paused_lock">🔒</string>
+</resources>
